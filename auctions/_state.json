@@ -1,5 +1,5 @@
 {
-  "lastFetch": "2026-12-29T06:25:14.788Z",
+  "lastFetch": "2026-12-29T16:59:45.629Z",
   "auctions": {
     "76794": {
       "slug": "southern-forest-products-auction-6-tracts-to-be-auctioned-76794",
@@ -543,9 +543,10 @@
     },
     "174297": {
       "slug": "9-acres-with-home-in-langdon-ks-174297",
-      "status": "pending",
+      "status": "accepting_bids",
       "name": "9 +/- Acres with Home in Langdon, KS",
-      "generated": "2026-11-19T20:11:59.815Z"
+      "generated": "2026-11-19T20:11:59.815Z",
+      "updated": "2026-12-29T16:59:45.629Z"
     },
     "175176": {
       "slug": "erie-ks-1551-acres-175176",
